@@ -1,0 +1,4 @@
+Emoji names and keywords: Unicode CLDR via Emojibase (Unicode license).
+Emoji artwork: Twemoji, https://github.com/jdecked/twemoji, licensed CC BY 4.0.
+Optimized SVG distribution: https://github.com/boywithkeyboard/twemoji_svg.
+https://creativecommons.org/licenses/by/4.0/
